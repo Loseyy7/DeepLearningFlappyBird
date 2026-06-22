@@ -1,0 +1,13 @@
+# CPU 版本 PyTorch（默认）
+torch>=1.9.0
+torchvision>=0.10.0
+
+# GPU 版本 PyTorch（取消下面一行的注释以启用）
+# 注意：请确保 CUDA 版本与 PyTorch 兼容
+# torch>=1.9.0+cu111 -f https://download.pytorch.org/whl/torch_stable.html
+# torchvision>=0.10.0+cu111 -f https://download.pytorch.org/whl/torch_stable.html
+
+# 其他依赖
+pygame>=2.0.0
+opencv-python>=4.5.0
+numpy>=1.19.0
